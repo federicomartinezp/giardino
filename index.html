@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Giardino I, Neuquén</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Recorré Giardino I: el edificio desde afuera, un departamento por dentro en 360, el hall, las cocheras y la terraza.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1a1c2b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Poppins:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="cargando">
+<svg hidden><defs>
+  <symbol id="logo" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47"/><path d="M75 24C66 34 57 27 46 28 31 29 21 40 22 50c1 7 8 9 14 7 8-3 6-15 10-22 4-6 15-3 21-5 5-1 7-4 8-6Z"/><path d="M36 33c-8 9-9 24-2 34 7 10 23 13 32 5 9-7 9-19 4-25-5-5-14-1-24-3 1 9 9 13 17 10 4-2 6-5 7-7"/><path d="M36 57c4 11 14 19 25 17"/></symbol>
+  <symbol id="i-living" viewBox="0 0 24 24"><path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 12.500a1.800 1.800 0 0 1 3.600 0V14h10.800v-1.500a1.800 1.800 0 0 1 3.600 0V18H3zM5.500 18v1.500M18.500 18v1.500"/></symbol>
+  <symbol id="i-cocina" viewBox="0 0 24 24"><path d="M5 11h14v6a2.500 2.500 0 0 1-2.500 2.500h-9A2.500 2.500 0 0 1 5 17zM3 13h2M19 13h2M4 11h16M9 8c0-1.500 1.200-1.500 1.200-3M13.500 8c0-1.500 1.200-1.500 1.200-3"/></symbol>
+  <symbol id="i-dorm" viewBox="0 0 24 24"><path d="M3 19v-5.500A2.500 2.500 0 0 1 5.500 11h13a2.500 2.500 0 0 1 2.500 2.500V19M3 16.500h18M5 11V7a1.500 1.500 0 0 1 1.500-1.500h11A1.500 1.500 0 0 1 19 7v4M8 11V9h3.500v2M12.500 11V9H16v2"/></symbol>
+  <symbol id="i-dorm2" viewBox="0 0 24 24"><path d="M4 5v14M4 16.500h16V19M4 12.500h13a3 3 0 0 1 3 3v1M6.500 12.500V10H11v2.500"/></symbol>
+  <symbol id="i-bano" viewBox="0 0 24 24"><path d="M3.500 12.500h17V14a4 4 0 0 1-4 4h-9a4 4 0 0 1-4-4zM7 18l-.8 1.800M17 18l.8 1.800M6 12.500V6.300A1.800 1.800 0 0 1 9.500 6M8 7.500 10.800 6"/></symbol>
+  <symbol id="i-balcon" viewBox="0 0 24 24"><path d="M3 13h18M4 13v6.500M8 13v6.500M12 13v6.500M16 13v6.500M20 13v6.500M3 19.500h18M8.200 9.500a3.800 3.800 0 0 1 7.600 0M12 2.800v1M5.500 5l.8.800M18.500 5l-.8.800"/></symbol>
+  <symbol id="i-hall" viewBox="0 0 24 24"><path d="M5 20V4.500h14V20M3 20h18M12 4.500V20M10 11.500v2M14 11.500v2"/></symbol>
+  <symbol id="i-cocheras" viewBox="0 0 24 24"><path d="M4 16.500v-3.200l2-4.600A2 2 0 0 1 7.800 7.500h8.400A2 2 0 0 1 18 8.700l2 4.600v3.200zM4 13h16M6 16.500V18M18 16.500V18M7 14.800h1.500M15.500 14.800H17"/></symbol>
+  <symbol id="i-terraza" viewBox="0 0 24 24"><path d="M12 5v14.500M3.500 11.500A8.600 8.600 0 0 1 12 5a8.600 8.600 0 0 1 8.500 6.500zM8.500 19.500h7"/></symbol>
+  <symbol id="i-edificio" viewBox="0 0 24 24"><path d="M6.500 20V4h11v16M4 20h16M10 8h4M10 11.500h4M10 15h4"/></symbol>
+</defs></svg>
+
+<canvas id="lienzo" aria-label="Maqueta 3D de Giardino I"></canvas>
+<div class="noche" id="noche"></div>
+<svg class="ondas" id="ondas" aria-hidden="true"></svg>
+
+<header>
+  <a class="marca" href="#" id="inicio" aria-label="Volver al inicio"><svg class="logo"><use href="#logo"/></svg><span>Giardino</span></a>
+  <nav><button id="n-edificio">Edificio</button><button id="n-depto">Departamento</button><a id="n-consulta" target="_blank" rel="noopener">Consultar</a></nav>
+</header>
+
+<main id="pista">
+  <section class="tapa" id="tapa">
+    <svg class="logo"><use href="#logo"/></svg>
+    <div><h1>Giardino <b>I</b></h1><p>Neuquén capital</p></div>
+  </section>
+  <section class="frase" id="f1"><h2>Siete pisos arriba</h2><p>La ciudad baja el volumen y aparecen la barda, el río y el cielo.</p></section>
+  <section class="frase" id="f2"><h2>Pasá, está abierto</h2><p>Departamento 7 B, tres ambientes con balcón.</p></section>
+</main>
+
+<div id="puntos"></div>
+<aside id="ficha" aria-live="polite" hidden><button class="cerrar" aria-label="Cerrar"></button><h3></h3><p class="dato"></p><p class="texto"></p><button class="ir"></button></aside>
+<button class="pista-scroll" id="bajar"><i></i>Deslizá para entrar</button>
+
+<div id="recorrido" hidden>
+  <div class="rotulo"><h2 id="r-nombre"></h2><p id="r-dato"></p></div>
+  <p class="ayuda" id="ayuda">Arrastrá para mirar alrededor</p>
+  <div class="barra">
+    <div class="solapas"><button data-g="depto" class="on">Departamento</button><button data-g="edificio">Edificio</button></div>
+    <div class="iconos" id="iconos"></div>
+  </div>
+  <button class="salir" id="salir" aria-label="Ver el edificio"><svg><use href="#i-edificio"/></svg><span>Ver el edificio</span></button>
+</div>
+<div id="saltos"></div>
+<p class="nota">Boceto, datos ilustrativos</p>
+<div class="velo" id="velo"><svg class="logo"><use href="#logo"/></svg></div>
+<div class="carga" id="carga"><svg class="logo"><use href="#logo"/></svg><p id="c-texto">Preparando el edificio</p><div><i id="c-barra"></i></div></div>
+<noscript><p style="position:fixed;inset:0;z-index:99;background:#1a1c2b;color:#fff;padding:20vh 10vw">Este recorrido necesita JavaScript.</p></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/datos.js"></script><script src="js/base.js"></script><script src="js/edificio.js"></script><script src="js/depto.js"></script><script src="js/comunes.js"></script><script src="js/app.js"></script>
+</body>
+</html>
